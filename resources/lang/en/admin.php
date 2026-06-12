@@ -1,0 +1,66 @@
+<?php
+
+return [
+    'control' => 'Admin Control',
+    'subtitle' => 'Create and edit content from one clean admin form.',
+    'back' => 'Back to Dashboard',
+    'editor' => 'Blog Post Editor',
+    'editor_subtitle' => 'Craft and publish blog content with a clean editor layout.',
+    'fill_subtitle' => 'Fill in the fields below and save your changes.',
+    'name' => 'Name',
+    'email' => 'Email',
+    'subject' => 'Subject',
+    'message' => 'Message',
+    'category_name' => 'Category Name',
+    'icon' => 'Icon',
+    'title' => 'Title',
+    'author_name' => 'Author Name',
+    'abstract' => 'Abstract',
+    'content' => 'Content',
+    'featured_image' => 'Featured Image',
+    'featured_image_hint' => 'Use a strong cover image for the post',
+    'image_url' => 'Image URL',
+    'tips' => 'Editor Tips',
+    'tip_1' => 'Write a short abstract that summarizes the post in 2 to 3 lines.',
+    'tip_2' => 'Use the content field for the full article body and sections.',
+    'tip_3' => 'Add a clean image URL that matches the article topic.',
+    'description' => 'Description',
+    'publisher' => 'Publisher',
+    'format' => 'Format',
+    'create' => 'Create',
+    'save' => 'Save Changes',
+    'cancel' => 'Cancel',
+    'lang_en' => 'English',
+    'lang_km' => 'Khmer',
+    'switch_lang' => 'Language',
+
+    // Bilingual form tabs
+    'tab_en' => '🇬🇧 English',
+    'tab_km' => '🇰🇭 Khmer',
+    'en_content_label' => 'English Content',
+    'en_content_hint' => 'Book title, author, abstract, and description in English',
+    'km_content_label' => 'Khmer Content',
+    'km_content_hint' => 'ចំណងជើង អ្នកនិពន្ធ សង្ខេប និងពិពណ៌នាក្នុងខ្មែរ',
+    'shared_fields' => 'Shared Details',
+    'shared_fields_hint' => 'These fields apply to both language versions',
+
+    // Category bilingual
+    'category_name_en' => 'Category Name (English)',
+    'category_name_km' => 'Category Name (Khmer)',
+
+    // Book bilingual
+    'book_title_en' => 'Title (English)',
+    'book_title_km' => 'Title (Khmer)',
+    'author_name_en' => 'Author Name (English)',
+    'author_name_km' => 'Author Name (Khmer)',
+    'abstract_en' => 'Abstract (English)',
+    'abstract_km' => 'Abstract (Khmer)',
+    'description_en' => 'Description (English)',
+    'description_km' => 'Description (Khmer)',
+
+    // Bilingual tips
+    'bilingual_tips_title' => 'Bilingual Tips',
+    'bilingual_tip_1' => 'Switch tabs between English and Khmer to edit each version.',
+    'bilingual_tip_2' => 'Both English and Khmer titles are required to publish.',
+    'bilingual_tip_3' => 'The image and PDF fields apply to both language versions.',
+];

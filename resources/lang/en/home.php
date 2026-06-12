@@ -1,0 +1,43 @@
+<?php
+
+return [
+    'title' => 'PBSU Digital Library - Knowledge for the Future',
+    'hero_title' => 'ចំណេះដឹងសម្រាប់អនាគត', // Fallback or title
+    'hero_title_en' => 'Knowledge for the Future',
+    'hero_desc' => 'Discover a world of knowledge through the PBSU Digital Library. We offer unlimited access to books, research papers, and learning resources.',
+    'search_placeholder' => 'Search book titles, authors, or topics...',
+    'btn_search_books' => 'Search Books',
+    'btn_start_learning' => 'Start Learning',
+    'hero_quote' => '"Education is the most powerful weapon"',
+    'popular_categories' => 'Popular Categories',
+    'view_all' => 'View All',
+    'featured_books' => 'Featured Books',
+    'btn_read_now' => 'Read Now',
+    'btn_explore' => 'Explore',
+    'repo_heading' => 'Research Repository',
+    'repo_desc' => 'We provide a platform for students and faculty to publish and discover high-quality research papers to drive innovation in Cambodia.',
+    'btn_go_to_repo' => 'Go to Repository',
+    'box_thesis_title' => 'Graduation Thesis',
+    'box_thesis_desc' => 'Over 3,000 theses from all faculties.',
+    'box_archive_title' => 'Historical Archives',
+    'box_archive_desc' => 'Rare documents preserved digitally.',
+    'box_data_title' => 'Research Data',
+    'box_data_desc' => 'Statistics and data for academic analysis.',
+    'box_collab_title' => 'Research Collaboration',
+    'box_collab_desc' => 'Connect with other researchers.',
+    'cta_title' => 'Become a member of PBSU Library today',
+    'cta_desc' => 'Get unlimited access to resources and join the largest learning community in Cambodia.',
+    'btn_register_now' => 'Register Now',
+    'btn_learn_more' => 'Learn More',
+    
+    // Stats
+    'stat_total_books' => 'Total Books',
+    'stat_students' => 'Active Students',
+    'stat_researchers' => 'Researchers',
+    'stat_resources' => 'Research Papers',
+    'stat_access' => '24/7 Access',
+    'stat_សៀវភៅសរុប' => 'Total Books',
+    'stat_និស្សិតសកម្ម' => 'Active Students',
+    'stat_ឯកសារស្រាវជ្រាវ' => 'Research Papers',
+    'stat_ការចូលប្រើប្រាស់' => '24/7 Access',
+];
