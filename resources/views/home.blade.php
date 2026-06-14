@@ -348,15 +348,6 @@
                         class="bg-white text-primary px-10 py-4 rounded-full font-khmer-headline font-bold hover:scale-105 transition-transform">{{ __('home.btn_register_now') }}</button>
                     <button
                         class="bg-transparent border-2 border-white text-white px-10 py-4 rounded-full font-khmer-headline font-bold hover:bg-white hover:text-primary transition-all">{{ __('home.btn_learn_more') }}</button>
-                </div> text-white mb-6">ក្លាយជាសមាជិកបណ្ណាល័យ PBSU ថ្ងៃនេះ</h2>
-                <p class="font-khmer-body text-body-lg text-on-primary-container mb-10 opacity-90">
-                    ទទួលបានការចូលប្រើប្រាស់ធនធានគ្មានដែនកំណត់ និងចូលរួមជាមួយសហគមន៍អ្នកសិក្សាដ៏ធំបំផុតនៅកម្ពុជា។
-                </p>
-                <div class="flex flex-col md:flex-row gap-stack-md justify-center">
-                    <button
-                        class="bg-white text-primary px-10 py-4 rounded-full font-khmer-headline font-bold hover:scale-105 transition-transform">ចុះឈ្មោះឥឡូវនេះ</button>
-                    <button
-                        class="bg-transparent border-2 border-white text-white px-10 py-4 rounded-full font-khmer-headline font-bold hover:bg-white hover:text-primary transition-all">ស្វែងយល់បន្ថែម</button>
                 </div>
             </div>
         </div>

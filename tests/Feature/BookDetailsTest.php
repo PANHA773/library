@@ -110,4 +110,38 @@ class BookDetailsTest extends TestCase
         $response->assertSee('រឿងគួរឱ្យចាប់អារម្មណ៍មួយអំពីការផ្លាស់ប្តូរឌីជីថល។');
         $response->assertSee('សៀវភៅពាក់ព័ន្ធ');
     }
+
+    public function test_admin_can_view_edit_book_page()
+    {
+        $category = Category::create([
+            'name' => 'Non-fiction',
+            'icon' => 'book',
+        ]);
+
+        $book = Book::create([
+            'category_id' => $category->id,
+            'title' => 'Original Book Title',
+            'author_name' => 'Original Author',
+            'abstract' => 'Original Abstract',
+            'description' => 'Original Description',
+        ]);
+
+        // Add English translation
+        $book->translations()->create([
+            'locale' => 'en',
+            'title' => 'Original Book Title English',
+            'author_name' => 'Original Author English',
+            'abstract' => 'Original Abstract English',
+            'description' => 'Original Description English',
+        ]);
+
+        $response = $this->withSession(['admin_authenticated' => true])
+            ->get("/admin/books/{$book->id}/edit");
+
+        $response->assertStatus(200);
+        $response->assertSee('Original Book Title English');
+        $response->assertSee('Original Author English');
+        $response->assertSee('Original Abstract English');
+        $response->assertSee('Original Description English');
+    }
 }

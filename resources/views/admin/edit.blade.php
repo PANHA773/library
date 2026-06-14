@@ -8,7 +8,7 @@
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Kantumruy+Pro:wght@400;600;700&display=swap" rel="stylesheet" />
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
-    <script src="https://cdn.ckeditor.com/4.22.1/full/ckeditor.js"></script>
+    <script src="https://cdn.ckeditor.com/4.25.1-lts/full/ckeditor.js"></script>
     <style>
         body {
             font-family: 'Inter', sans-serif;
@@ -136,12 +136,12 @@
                                 <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
                                     <div>
                                         <label class="block text-sm font-medium text-slate-600 mb-2">Title (English)</label>
-                                        <input type="text" name="en_title" value="{{ old('en_title', $item->getTranslation('en')?->title ?? $item->attributes['title'] ?? '') }}" class="w-full rounded-2xl border border-slate-300 bg-white px-4 py-4 focus:outline-none focus:ring-4 focus:ring-primary/10" placeholder="Book title in English" required>
+                                        <input type="text" name="en_title" value="{{ old('en_title', $item->getTranslation('en')?->title ?? $item->getRawOriginal('title') ?? '') }}" class="w-full rounded-2xl border border-slate-300 bg-white px-4 py-4 focus:outline-none focus:ring-4 focus:ring-primary/10" placeholder="Book title in English" required>
                                         @error('en_title')<span class="text-red-500 text-sm mt-1">{{ $message }}</span>@enderror
                                     </div>
                                     <div>
                                         <label class="block text-sm font-medium text-slate-600 mb-2">Author Name (English)</label>
-                                        <input type="text" name="en_author_name" value="{{ old('en_author_name', $item->getTranslation('en')?->author_name ?? $item->attributes['author_name'] ?? '') }}" class="w-full rounded-2xl border border-slate-300 bg-white px-4 py-4 focus:outline-none focus:ring-4 focus:ring-primary/10" placeholder="Author name in English">
+                                        <input type="text" name="en_author_name" value="{{ old('en_author_name', $item->getTranslation('en')?->author_name ?? $item->getRawOriginal('author_name') ?? '') }}" class="w-full rounded-2xl border border-slate-300 bg-white px-4 py-4 focus:outline-none focus:ring-4 focus:ring-primary/10" placeholder="Author name in English">
                                         @error('en_author_name')<span class="text-red-500 text-sm mt-1">{{ $message }}</span>@enderror
                                     </div>
                                 </div>
@@ -149,13 +149,13 @@
 
                             <div class="rounded-[28px] border border-slate-200 bg-slate-50 p-5">
                                 <label class="block text-sm font-medium text-slate-600 mb-2">Abstract (English)</label>
-                                <textarea name="en_abstract" rows="4" class="w-full rounded-3xl border border-slate-300 bg-white px-4 py-4 focus:outline-none focus:ring-4 focus:ring-primary/10" placeholder="Brief summary in English">{{ old('en_abstract', $item->getTranslation('en')?->abstract ?? $item->attributes['abstract'] ?? '') }}</textarea>
+                                <textarea name="en_abstract" rows="4" class="w-full rounded-3xl border border-slate-300 bg-white px-4 py-4 focus:outline-none focus:ring-4 focus:ring-primary/10" placeholder="Brief summary in English">{{ old('en_abstract', $item->getTranslation('en')?->abstract ?? $item->getRawOriginal('abstract') ?? '') }}</textarea>
                                 @error('en_abstract')<span class="text-red-500 text-sm mt-1">{{ $message }}</span>@enderror
                             </div>
 
                             <div class="rounded-[28px] border border-slate-200 bg-slate-50 p-5">
                                 <label class="block text-sm font-medium text-slate-600 mb-2">Description (English)</label>
-                                <textarea name="en_description" rows="8" class="w-full rounded-3xl border border-slate-300 bg-white px-4 py-4 focus:outline-none focus:ring-4 focus:ring-primary/10">{{ old('en_description', $item->getTranslation('en')?->description ?? $item->attributes['description'] ?? '') }}</textarea>
+                                <textarea name="en_description" rows="8" class="w-full rounded-3xl border border-slate-300 bg-white px-4 py-4 focus:outline-none focus:ring-4 focus:ring-primary/10">{{ old('en_description', $item->getTranslation('en')?->description ?? $item->getRawOriginal('description') ?? '') }}</textarea>
                                 @error('en_description')<span class="text-red-500 text-sm mt-1">{{ $message }}</span>@enderror
                             </div>
                         </div>
